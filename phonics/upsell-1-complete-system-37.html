@@ -84,10 +84,16 @@ summary{font-weight:800;cursor:pointer}
     <p>One click adds it to the card you just used — no re-typing, no new checkout. The price above is the full price of this step, shown before you click.</p>
 
     <div class="cta">
-      <!-- ===== CAKTO-UPSELL-CODE: COLE AQUI o código do gerador de upsell da Cakto ===== -->
-      <p class="placeholder">[ Cakto 1-click accept / decline buttons go here ]</p>
-      <p>Accept: “Yes, add the Complete Phonics System by Level — US$37”<br>Decline: “No thanks — the starter set is enough for now”</p>
-      <!-- ===== /CAKTO-UPSELL-CODE ===== -->
+      <!-- CAKTO-UPSELL: snippet no formato documentado na API pública da Cakto (docs.cakto.com.br/api-reference/offers/upsell-code), offer-id do checkout fp3oofh_1560169; recusar e fallback são links próprios garantidos -->
+      <div>
+        <meta charset="UTF-8">
+        <cakto-upsell-buttons>
+          <cakto-upsell-accept bg-color="#0f7865" text-color="#ffffff" upsell-accept-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/upsell-2-mega-bundle-67.html" offer-id="fp3oofh" offer-type="upsell" upsell-reject-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/upsell-2-mega-bundle-67.html">Yes, add the Complete Phonics System by Level — US$37</cakto-upsell-accept>
+        </cakto-upsell-buttons>
+        <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+      </div>
+      <p style="margin-top:14px"><a href="upsell-2-mega-bundle-67.html">No thanks — the starter set is enough for now</a></p>
+      <p class="fine">Button not loading? <a href="https://pay.cakto.com.br/fp3oofh_1560169">Complete this step at checkout instead</a>.</p>
     </div>
 
     <p class="fine">Optional. Your starter set (and the order bump, if you added it) is yours either way. You can come back later at the then-current price; declining now does not affect your purchase or your access.</p>

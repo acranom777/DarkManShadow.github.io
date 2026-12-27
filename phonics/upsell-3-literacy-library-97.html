@@ -84,10 +84,16 @@ summary{font-weight:800;cursor:pointer}
     <p>One click adds it to the card you just used — no re-typing, no new checkout. The price above is the full price of this step, shown before you click.</p>
 
     <div class="cta">
-      <!-- ===== CAKTO-UPSELL-CODE: COLE AQUI o código do gerador de upsell da Cakto ===== -->
-      <p class="placeholder">[ Cakto 1-click accept / decline buttons go here ]</p>
-      <p>Accept: “Yes, add the Complete Literacy Library and Activity Centers — US$97”<br>Decline: “No thanks — materials without the training are fine for me”</p>
-      <!-- ===== /CAKTO-UPSELL-CODE ===== -->
+      <!-- CAKTO-UPSELL: snippet no formato documentado na API pública da Cakto (docs.cakto.com.br/api-reference/offers/upsell-code), offer-id do checkout devg7we_1560210; recusar e fallback são links próprios garantidos -->
+      <div>
+        <meta charset="UTF-8">
+        <cakto-upsell-buttons>
+          <cakto-upsell-accept bg-color="#0f7865" text-color="#ffffff" upsell-accept-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/upsell-4-lesson-plans-47.html" offer-id="devg7we" offer-type="upsell" upsell-reject-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/upsell-4-lesson-plans-47.html">Yes, add the Complete Literacy Library — US$97</cakto-upsell-accept>
+        </cakto-upsell-buttons>
+        <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+      </div>
+      <p style="margin-top:14px"><a href="upsell-4-lesson-plans-47.html">No thanks — continue without the Library</a></p>
+      <p class="fine">Button not loading? <a href="https://pay.cakto.com.br/devg7we_1560210">Complete this step at checkout instead</a>.</p>
     </div>
 
     <p class="fine">Optional. Declining does not change anything you already purchased. If you later want the training-and-library step, it will be offered at the then-current terms.</p>

@@ -84,10 +84,16 @@ summary{font-weight:800;cursor:pointer}
     <p>One click adds it to the card you just used — no re-typing, no new checkout. The price above is the full price of this step, shown before you click.</p>
 
     <div class="cta">
-      <!-- ===== CAKTO-UPSELL-CODE: COLE AQUI o código do gerador de upsell da Cakto ===== -->
-      <p class="placeholder">[ Cakto 1-click accept / decline buttons go here ]</p>
-      <p>Accept: “Yes, add the Full School Year Phonics Mega Bundle — US$67”<br>Decline: “No thanks — I'll plan the year with what I have”</p>
-      <!-- ===== /CAKTO-UPSELL-CODE ===== -->
+      <!-- CAKTO-UPSELL: snippet no formato documentado na API pública da Cakto (docs.cakto.com.br/api-reference/offers/upsell-code), offer-id do checkout 7pjgvs6_1560195; recusar e fallback são links próprios garantidos -->
+      <div>
+        <meta charset="UTF-8">
+        <cakto-upsell-buttons>
+          <cakto-upsell-accept bg-color="#0f7865" text-color="#ffffff" upsell-accept-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/upsell-3-literacy-library-97.html" offer-id="7pjgvs6" offer-type="upsell" upsell-reject-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/upsell-3-literacy-library-97.html">Yes, add the Full School Year Phonics Mega Bundle — US$67</cakto-upsell-accept>
+        </cakto-upsell-buttons>
+        <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+      </div>
+      <p style="margin-top:14px"><a href="upsell-3-literacy-library-97.html">No thanks — continue without the Mega Bundle</a></p>
+      <p class="fine">Button not loading? <a href="https://pay.cakto.com.br/7pjgvs6_1560195">Complete this step at checkout instead</a>.</p>
     </div>
 
     <p class="fine">Optional, like every step. What you already bought stays fully usable; this bundle is about coverage and convenience, not about unlocking anything you already paid for.</p>

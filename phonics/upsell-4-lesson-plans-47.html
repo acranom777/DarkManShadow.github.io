@@ -83,10 +83,16 @@ summary{font-weight:800;cursor:pointer}
     <p>One click adds it to the card you just used — no re-typing, no new checkout. The price above is the full price of this step, shown before you click.</p>
 
     <div class="cta">
-      <!-- ===== CAKTO-UPSELL-CODE: COLE AQUI o código do gerador de upsell da Cakto ===== -->
-      <p class="placeholder">[ Cakto 1-click accept / decline buttons go here ]</p>
-      <p>Accept: “Yes, add Lesson Plans, Sub Plans and 12-Month Updates — US$47”<br>Decline: “No thanks — I'll write my own plans”</p>
-      <!-- ===== /CAKTO-UPSELL-CODE ===== -->
+      <!-- CAKTO-UPSELL: snippet no formato documentado na API pública da Cakto (docs.cakto.com.br/api-reference/offers/upsell-code), offer-id do checkout satb53u_1560227; recusar e fallback são links próprios garantidos -->
+      <div>
+        <meta charset="UTF-8">
+        <cakto-upsell-buttons>
+          <cakto-upsell-accept bg-color="#0f7865" text-color="#ffffff" upsell-accept-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/thank-you.html" offer-id="satb53u" offer-type="upsell" upsell-reject-url="https://acranom777.github.io/DarkManShadow.github.io/phonics/thank-you.html">Yes, add Lesson Plans, Sub Plans and Updates — US$47</cakto-upsell-accept>
+        </cakto-upsell-buttons>
+        <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+      </div>
+      <p style="margin-top:14px"><a href="thank-you.html">No thanks — finish my order</a></p>
+      <p class="fine">Button not loading? <a href="https://pay.cakto.com.br/satb53u_1560227">Complete this step at checkout instead</a>.</p>
     </div>
 
     <p class="fine">That is a completely reasonable choice. Your previous purchases remain yours, complete as described. This is the last optional step.</p>
