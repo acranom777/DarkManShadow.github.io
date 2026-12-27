@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /DarkManShadow.github.io/phonics/
+Disallow: /DarkManShadow.github.io/phonics/upsell-1-complete-system-37.html
+Disallow: /DarkManShadow.github.io/phonics/upsell-2-mega-bundle-67.html
+Disallow: /DarkManShadow.github.io/phonics/upsell-3-literacy-library-97.html
+Disallow: /DarkManShadow.github.io/phonics/upsell-4-lesson-plans-47.html
+Disallow: /DarkManShadow.github.io/phonics/thank-you.html
+Disallow: /DarkManShadow.github.io/phonics/free-download.html
+
+Sitemap: https://acranom777.github.io/DarkManShadow.github.io/phonics/sitemap.xml
