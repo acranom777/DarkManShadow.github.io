@@ -5,11 +5,11 @@
 <section class="hero"><h1>Your Next Phonics Week, Already Planned by Skill.</h1>
 <p>Free: 7-minute assessment + 5 decodable passages + fluency strips + answer key. Printable, ready for Monday. No card, no trial.</p></section>
 <section class="card"><ul><li><strong>7-minute assessment</strong> — find the right starting skill</li><li><strong>5 passages</strong> matched to that skill</li><li><strong>Fluency strips</strong> for daily warm-ups</li><li><strong>Answer key</strong> — check in minutes</li></ul>
-<!-- FORM: conectar à ferramenta de e-mail aprovada pelo dono; action/method definidos na conexão. Consentimento de marketing separado e desmarcado. -->
-<form method="post" action="EMAIL_TOOL_FORM_ACTION_TO_CONNECT">
+<!-- FORM: Sequenzy public endpoint, list Phonics Free Skill Week. -->
+<form method="post" action="https://api.sequenzy.com/api/v1/forms/4a97f33ab26b442885c0f989?lists=065720561aad494fb573e2eb&tags=xk0ia5fm3nsq8odxy1wueakg"><input type="hidden" name="redirectUrl" value="https://acranom777.github.io/DarkManShadow.github.io/phonics/free-download.html">
 <label>Your email address<input type="email" name="email" required placeholder="you@example.com"></label>
-<label>First name (optional)<input type="text" name="first_name"></label>
-<label class="fine"><input type="checkbox" name="marketing_consent"> Yes, also send me occasional phonics ideas, free resources and offers. Unsubscribe anytime; unsubscribing does not affect the free download.</label>
+<label>First name (optional)<input type="text" name="firstName"></label>
+<label class="fine"><input type="checkbox" name="customAttributes[marketingConsent]" value="yes"> Yes, also send me occasional phonics ideas, free resources and offers. Unsubscribe anytime; unsubscribing does not affect the free download.</label>
 <p class="fine">By submitting, you ask us to email you the free skill week. We do not sell your email. See our <a href="privacy.html">Privacy Policy</a>.</p>
 <button type="submit">Send Me the Free Skill Week</button></form>
 <p class="fine">One skill week — a sample, not a full curriculum, no guaranteed outcome. It shows the format before you spend anything.</p></section>
