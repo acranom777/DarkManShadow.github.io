@@ -47,18 +47,18 @@ summary{font-weight:800;cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 <script defer>document.addEventListener('DOMContentLoaded',function(){var els=document.querySelectorAll('.card,details');els.forEach(function(e){e.classList.add('reveal')});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('on')})}});</script>
-</head>
+<link rel="stylesheet" href="medusa-motion.css"></head>
 <body>
 <main class="wrap">
   <div class="top"><div class="logo">Phonics <span>Path</span> Press</div><div class="step">Step 2 of 4 · Optional</div></div>
 
-  <section class="hero">
+  <section class="hero mm-hero">
     <div class="eyebrow"><span class="check">✓</span> One more step — only if it helps</div>
-    <h1>The Next 36 Weeks, Already Mapped.</h1>
+    <h1 class="mm-giant">The Next 36 Weeks, Already Mapped.</h1>
     <p class="lead">If the complete system is the progression, the Mega Bundle is the school year covered: phonics materials organized to carry a full year of instruction and practice, without mid-year gaps where you are scrambling to create or find the next set.</p>
   </section>
 
-  <section class="card">
+  <section class="card" data-reveal>
     <h2>Inside, page by page</h2>
     <ul>
         <li><strong>36 weeks mapped day by day</strong> (teach Mon, practice Tue–Thu, check Fri), review built into every block</li>
@@ -71,7 +71,7 @@ summary{font-weight:800;cursor:pointer}
     <div class="cost"><strong>The cost of waiting:</strong> a progression without a calendar still leaves every week to be assembled by hand — usually the night before.</div>
   </section>
 
-  <section class="card">
+  <section class="card" data-reveal>
     <div class="price"><span class="amount">US$67</span><span class="per">one-time · under US$2 per school week, whichever week you start</span></div>
     <p>Add it with one click if your payment is recognized, or complete at checkout — either way the total, including any service fee, is shown before you confirm.</p>
 
@@ -92,5 +92,5 @@ summary{font-weight:800;cursor:pointer}
   <p class="fine">Digital product · Printable · Access instructions are sent to your email after purchase.<br>
   Each step is optional and complete on its own — declining removes nothing you already bought.</p>
 </main>
-<section style="max-width:720px;margin:28px auto;padding:20px;border:1px solid #d9d3ff;border-radius:16px;background:#f7f5ff;color:#1d2440"><h2>7-day guarantee & support</h2><p>Try it in your classroom. If it is not right for your students, request a refund within 7 days of purchase through your Cakto purchase receipt / buyer area, or reply to any email we send you. Approved refunds are returned to the original payment method; access to refunded materials ends when the refund is processed.</p><p>Need help with access or downloads? Reply to any email we send you, or use the support contact shown on your Cakto receipt. Please include the email used at checkout so we can find your purchase.</p></section></body>
+<section style="max-width:720px;margin:28px auto;padding:20px;border:1px solid #d9d3ff;border-radius:16px;background:#f7f5ff;color:#1d2440" data-reveal><h2>7-day guarantee & support</h2><p>Try it in your classroom. If it is not right for your students, request a refund within 7 days of purchase through your Cakto purchase receipt / buyer area, or reply to any email we send you. Approved refunds are returned to the original payment method; access to refunded materials ends when the refund is processed.</p><p>Need help with access or downloads? Reply to any email we send you, or use the support contact shown on your Cakto receipt. Please include the email used at checkout so we can find your purchase.</p></section><script src="medusa-motion.js" defer></script></body>
 </html>

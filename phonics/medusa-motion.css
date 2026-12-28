@@ -1,0 +1,31 @@
+/* MEDUSA Motion — kit reutilizável de animação premium (código original, sem dependência)
+   Uso: <link rel="stylesheet" href="medusa-motion.css"> + <script src="medusa-motion.js" defer></script>
+   Marque elementos com data-reveal, títulos com .mm-giant, antes/depois com .mm-compare. */
+:root{
+  --mm-accent:#7c3aed; --mm-accent2:#db2777; --mm-ink:#0b0714; --mm-paper:#ffffff;
+  --mm-ease:cubic-bezier(.22,1,.36,1);
+}
+.mm-giant{font-size:clamp(2.3rem,8.5vw,4.3rem);line-height:.95;letter-spacing:-.03em;font-weight:900}
+.mm-giant .mm-word{display:inline-block;overflow:hidden;vertical-align:bottom}
+.mm-giant .mm-word>span{display:inline-block;transform:translateY(110%);transition:transform .9s var(--mm-ease)}
+.mm-giant.mm-in .mm-word>span{transform:none}
+html.mm-js [data-reveal]{opacity:0;transform:translateY(36px);transition:opacity .8s var(--mm-ease),transform .8s var(--mm-ease)}
+html.mm-js [data-reveal="left"]{transform:translateX(-44px)}
+html.mm-js [data-reveal="zoom"]{transform:scale(.94)}
+html.mm-js [data-reveal].mm-in{opacity:1;transform:none}
+.mm-hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% 0%,var(--mm-accent2) 0%,var(--mm-accent) 45%,var(--mm-ink) 100%);color:#fff}
+.mm-hero::after{content:"";position:absolute;inset:auto -20% -55% -20%;height:70%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.28),transparent 70%);animation:mm-drift 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes mm-drift{from{transform:translateX(-4%) scale(1)}to{transform:translateX(4%) scale(1.15)}}
+.mm-cta{display:inline-block;background:#fff;color:var(--mm-ink);font-weight:800;padding:1rem 1.6rem;border-radius:999px;text-decoration:none;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .25s var(--mm-ease)}
+.mm-cta:hover{transform:translateY(-3px) scale(1.02)}
+.mm-compare{position:relative;overflow:hidden;border-radius:20px;--mm-pos:50%}
+.mm-compare .mm-after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--mm-pos))}
+.mm-compare .mm-handle{position:absolute;top:0;bottom:0;left:var(--mm-pos);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 18px rgba(0,0,0,.5)}
+.mm-compare input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.mm-marquee{overflow:hidden;white-space:nowrap}
+.mm-marquee>div{display:inline-block;animation:mm-scroll 22s linear infinite}
+@keyframes mm-scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .mm-giant .mm-word>span,html.mm-js [data-reveal]{transform:none;opacity:1;transition:none}
+  .mm-hero::after,.mm-marquee>div{animation:none}
+}

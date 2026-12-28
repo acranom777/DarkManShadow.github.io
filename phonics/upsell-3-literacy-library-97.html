@@ -47,18 +47,18 @@ summary{font-weight:800;cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 <script defer>document.addEventListener('DOMContentLoaded',function(){var els=document.querySelectorAll('.card,details');els.forEach(function(e){e.classList.add('reveal')});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('on')})}});</script>
-</head>
+<link rel="stylesheet" href="medusa-motion.css"></head>
 <body>
 <main class="wrap">
   <div class="top"><div class="logo">Phonics <span>Path</span> Press</div><div class="step">Step 3 of 4 · Optional</div></div>
 
-  <section class="hero">
+  <section class="hero mm-hero">
     <div class="eyebrow"><span class="check">✓</span> Materials + training, together</div>
-    <h1>Turn Centers From Busywork Into a Rotation That Teaches.</h1>
+    <h1 class="mm-giant">Turn Centers From Busywork Into a Rotation That Teaches.</h1>
     <p class="lead">Materials alone do not run a literacy block. This step pairs a complete literacy library and activity centers with a short training (mini-course) on how to set them up, rotate them, and keep them working — plus 12 months of library updates from purchase.</p>
   </section>
 
-  <section class="card">
+  <section class="card" data-reveal>
     <h2>Inside, page by page</h2>
     <ul>
         <li><strong>Mini-training:</strong> 6 modules (how reading develops, diagnosing a stuck reader, blending, fluency, vocabulary, running centers), each with an apply-this-week worksheet</li>
@@ -71,7 +71,18 @@ summary{font-weight:800;cursor:pointer}
     <div class="cost"><strong>The cost of waiting:</strong> centers without a rotation system become busywork within a month; the training is what keeps them teaching.</div>
   </section>
 
-  <section class="card">
+  <section class="card" data-reveal>
+    <h2>What US$97 actually buys — four named layers, not one PDF</h2>
+    <ul>
+        <li><strong>Layer 1 · The library:</strong> 24 texts by level, with 36-word lists and 12 sentence sets per level</li>
+        <li><strong>Layer 2 · The activity centers:</strong> 12 distinct centers, each with its own goal, directions, cards and finish line</li>
+        <li><strong>Layer 3 · The training:</strong> a 6-module mini-course (how reading develops, diagnosing a stuck reader, blending, fluency, vocabulary, running centers), each module with an apply-this-week worksheet</li>
+        <li><strong>Layer 4 · 12 months of updates:</strong> new texts, sentence sets and centers added to the library during the 12 months after purchase</li>
+    </ul>
+    <p>The math, plainly: 24 texts + 12 centers + 6 training modules = 42 named pieces, plus a year of updates, for one US$97 payment — about US$2.31 per named piece before counting the updates, or about US$8.08 per month across the update year. No subscription after that; what you downloaded stays yours.</p>
+  </section>
+
+  <section class="card" data-reveal>
     <div class="price"><span class="amount">US$97</span><span class="per">one-time · library + 12 centers + mini-training, one payment</span></div>
     <p>Add it with one click if your payment is recognized, or complete at checkout — either way the total, including any service fee, is shown before you confirm.</p>
 
@@ -92,5 +103,5 @@ summary{font-weight:800;cursor:pointer}
   <p class="fine">Digital product · Printable · Access instructions are sent to your email after purchase.<br>
   Each step is optional and complete on its own — declining removes nothing you already bought.</p>
 </main>
-<section style="max-width:720px;margin:28px auto;padding:20px;border:1px solid #d9d3ff;border-radius:16px;background:#f7f5ff;color:#1d2440"><h2>7-day guarantee & support</h2><p>Try it in your classroom. If it is not right for your students, request a refund within 7 days of purchase through your Cakto purchase receipt / buyer area, or reply to any email we send you. Approved refunds are returned to the original payment method; access to refunded materials ends when the refund is processed.</p><p>Need help with access or downloads? Reply to any email we send you, or use the support contact shown on your Cakto receipt. Please include the email used at checkout so we can find your purchase.</p></section></body>
+<section style="max-width:720px;margin:28px auto;padding:20px;border:1px solid #d9d3ff;border-radius:16px;background:#f7f5ff;color:#1d2440" data-reveal><h2>7-day guarantee & support</h2><p>Try it in your classroom. If it is not right for your students, request a refund within 7 days of purchase through your Cakto purchase receipt / buyer area, or reply to any email we send you. Approved refunds are returned to the original payment method; access to refunded materials ends when the refund is processed.</p><p>Need help with access or downloads? Reply to any email we send you, or use the support contact shown on your Cakto receipt. Please include the email used at checkout so we can find your purchase.</p></section><script src="medusa-motion.js" defer></script></body>
 </html>
