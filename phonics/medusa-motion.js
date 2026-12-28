@@ -27,4 +27,14 @@
       box.style.setProperty("--mm-pos", range.value + "%");
     });
   });
+  // mm-fallback: se algo travar, nada fica invisível
+  setTimeout(function () {
+    document.querySelectorAll("[data-reveal]:not(.mm-in), .mm-giant:not(.mm-in)").forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.2) el.classList.add("mm-in");
+    });
+  }, 2500);
+  if (!("IntersectionObserver" in window)) {
+    document.querySelectorAll("[data-reveal], .mm-giant").forEach(function (el) { el.classList.add("mm-in"); });
+  }
 })();
