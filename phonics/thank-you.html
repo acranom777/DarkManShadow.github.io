@@ -20,7 +20,7 @@ summary{font-weight:800;cursor:pointer}
 </style>
 <script defer>document.addEventListener('DOMContentLoaded',function(){var els=document.querySelectorAll('.card,details');els.forEach(function(e){e.classList.add('reveal')});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('on')})}});</script>
 <link rel="stylesheet" href="medusa-motion.css"></head>
-<body><main class="wrap"><section class="card" data-reveal><h1 class="mm-giant">You're in. Here's what happens next.</h1>
+<body><a class="mm-skip" href="#main">Skip to content</a><main id="main" tabindex="-1" class="wrap"><section class="card" data-reveal><h1 class="mm-giant">You're in. Here's what happens next.</h1>
 <ul><li>Access instructions were sent to your email by the checkout platform.</li>
 <li>Start with the skill you're teaching this week. Print only that.</li>
 <li>Teach, read, check, move on — the tracker names each reader's next step.</li>

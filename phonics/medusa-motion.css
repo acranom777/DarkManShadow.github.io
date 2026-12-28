@@ -29,3 +29,16 @@ html.mm-js [data-reveal].mm-in{opacity:1;transform:none}
   .mm-giant .mm-word>span,html.mm-js [data-reveal]{transform:none;opacity:1;transition:none}
   .mm-hero::after,.mm-marquee>div{animation:none}
 }
+/* Acessibilidade + mobile (auditoria 2026-12-28) */
+body{overflow-x:clip}
+img,video{max-width:100%;height:auto}
+a,button,input,select,textarea,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px;box-shadow:0 0 0 5px #2a1a7a}
+.mm-skip{position:absolute;left:12px;top:-60px;z-index:99;background:#2a1a7a;color:#fff;padding:12px 16px;border-radius:10px;font-weight:800;text-decoration:none}
+.mm-skip:focus{top:12px}
+input[type=checkbox],input[type=radio]{width:20px;height:20px;vertical-align:-4px;accent-color:#5b3df0}
+.fine a,footer a{display:inline-block;padding:10px 6px}
+.mm-compare:focus-within{outline:3px solid #f59e0b;outline-offset:3px}
+.mm-giant{overflow-wrap:break-word}
+@media (max-width:480px){.mm-cta{width:100%;box-sizing:border-box;text-align:center}}
+@media (prefers-reduced-motion:reduce){.mm-cta{transition:none}html{scroll-behavior:auto}}
